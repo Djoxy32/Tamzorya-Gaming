@@ -1,7 +1,7 @@
 (function () {
   'use strict';
   const { sb, esc, fmt, state, routes, ACT, FORMS, q, view } = TZ;
-  const T = [['stats', '📊 Stats'], ['comps', '🎮 Compétitions'], ['partners', '🏢 Partenaires'], ['players', '👥 Joueurs'], ['pay', '💰 Paiements'], ['matches', '⚔️ Matchs'], ['results', '🏆 Résultats'], ['points', '⭐ Barème'], ['grand', '👑 Grand Tournoi'], ['docs', '📄 Documents'], ['msgs', '💬 Messages'], ['mod', '🛡️ Modération'], ['features', '🧪 Nouveautés'], ['audit', '🧾 Audit']];
+  const T = [['stats', '📊 Stats'], ['comps', '🎮 Compétitions'], ['partners', '🏢 Partenaires'], ['players', '👥 Joueurs'], ['pay', '💰 Paiements'], ['matches', '⚔️ Matchs'], ['results', '🏆 Résultats'], ['points', '⭐ Barème'], ['grand', '👑 Grand tournoir'] ,  ['Nouv' ,'Nouveaute'] ['docs', '📄 Documents'], ['msgs', '💬 Messages'], ['mod', '🛡️ Modération'], ['features', '🧪 Nouveautés'], ['audit', '🧾 Audit']];
   const picker = (tab, arg, items) => `<select onchange="location.hash='#/admin/${tab}/'+this.value"><option value="">Choisir une compétition…</option>${items.map((c) => `<option value="${c.id}" ${c.id === arg ? 'selected' : ''}>${esc(c.name)} (${TZ.COMP[c.status]})</option>`).join('')}</select>`;
   const name = (r) => esc(r.gamer_tag || r.display_name || r.user_id);
 
